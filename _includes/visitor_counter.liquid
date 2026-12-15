@@ -14,5 +14,23 @@
         referrerpolicy="no-referrer"
       >
     </a>
+    {% assign countries = site.visitor_counter.countries %}
+    {% if countries.enabled and countries.stats_url != blank and countries.image_url != blank %}
+      <a
+        class="visitor-counter-countries"
+        href="{{ countries.stats_url | escape }}"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Open the public visitor statistics by country"
+      >
+        <span class="visitor-counter-label">Visitors by country</span>
+        <img
+          src="{{ countries.image_url | escape }}"
+          alt="Visitor counts by country — open detailed statistics"
+          decoding="async"
+          referrerpolicy="no-referrer"
+        >
+      </a>
+    {% endif %}
   </div>
 {% endif %}

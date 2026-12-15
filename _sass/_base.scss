@@ -473,6 +473,11 @@ ul.task-list input[type="checkbox"] {
 
 // Footer
 .visitor-counter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
   margin-top: 2rem;
   margin-bottom: 2rem;
   text-align: center;
@@ -481,6 +486,23 @@ ul.task-list input[type="checkbox"] {
     height: 20px;
     width: auto;
     vertical-align: middle;
+  }
+
+  .visitor-counter-countries {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+
+  .visitor-counter-label {
+    color: var(--global-text-color-light);
+    font-size: 0.75rem;
   }
 }
 

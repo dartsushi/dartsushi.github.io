@@ -56,6 +56,20 @@ the image request omits the page's referrer. See the provider's [privacy policy]
 The badge is included only when `JEKYLL_ENV=production` (as in the deployment workflow), so ordinary local previews do not add views.
 To preview it, use a production build with a temporary config override setting `visitor_counter.id` to a separate test ID.
 
+### Public country breakdown
+
+A [Flag Counter](https://flagcounter.com/) image beside the Hits badge shows visitor counts for up to eight countries.
+Clicking it opens the public country report. The same counter is included on every page, so the report covers the whole site.
+The `visitor_counter.countries` settings in `_config.yml` control the image and statistics URLs; set `enabled: false` to hide it.
+
+Country statistics start when this counter is added and cannot be recovered from the older Hits total. Flag Counter estimates
+countries from visitors' IP addresses; VPNs and proxies can affect the result. Its default visitor count records repeat visitors
+at most once per 24 hours, while Hits counts page views, so the totals measure different things. See the provider's
+[FAQ](https://flagcounter.com/faq.html) and [privacy policy](https://flagcounter.com/privacy.html).
+
+This image also loads only in production. For local production previews, set `visitor_counter.countries.enabled: false`
+in the temporary config override to avoid adding test visits to the live country report.
+
 ## Modifying the CV information
 
 There are currently 2 different ways of generating the CV page content. The first one is by using a json file located in [assets/json/resume.json](assets/json/resume.json). It is a [known standard](https://jsonresume.org/) for creating a CV programmatically. The second one, currently used as a fallback when the json file is not found, is by using a yml file located in [\_data/cv.yml](_data/cv.yml). This was the original way of creating the CV page content and since it is more human readable than a json file we decided to keep it as an option.

@@ -84,6 +84,10 @@ openpanel_analytics: # your Openpanel analytics client ID (format: XXXXXXXX-XXXX
 visitor_counter:
   enabled: true
   id: dartsushi.github.io
+  countries:
+    enabled: true
+    stats_url: https://info.flagcounter.com/Ag8A
+    image_url: https://s05.flagcounter.com/count2/Ag8A/bg_FFFFFF/txt_334155/border_E2E8F0/columns_2/maxflags_8/viewers_0/labels_1/pageviews_0/flags_0/percent_0/
 
 # For Google Search Console, see https://support.google.com/webmasters/answer/9008080?hl=en#meta_tag_verification&zippy=%2Chtml-tag
 google_site_verification: # your google-site-verification ID (Google Search Console)
