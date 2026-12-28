@@ -5,19 +5,21 @@
 @use "sass:color";
 
 :root {
-  --global-bg-color: #f8f6f0;
+  --global-bg-color: #f7f6f1;
   --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #10212a;
-  --global-text-color-light: #5e7078;
-  --global-theme-color: #0f766e;
-  --global-hover-color: #0b5d57;
+  --global-text-color: #20352d;
+  --global-text-color-light: #64716a;
+  --global-theme-color: #245c47;
+  --global-hover-color: #173f30;
+  --global-button-text-color: #fff;
+  --global-feature-bg-color: #183e32;
   --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-dark};
-  --global-footer-text-color: #{$grey-color-light};
-  --global-footer-link-color: #{$white-color};
+  --global-footer-bg-color: #eeeee7;
+  --global-footer-text-color: #64716a;
+  --global-footer-link-color: #245c47;
   --global-distill-app-color: #{$grey-color};
   --global-divider-color: rgba(15, 36, 48, 0.12);
-  --global-card-bg-color: rgba(255, 255, 255, 0.92);
+  --global-card-bg-color: #fcfcf8;
   --global-highlight-color: #b45309;
   --global-back-to-top-bg-color: #{rgba($black-color, 0.4)};
   --global-back-to-top-text-color: #{$white-color};
@@ -71,19 +73,21 @@
 }
 
 html[data-theme="dark"] {
-  --global-bg-color: #0d1720;
+  --global-bg-color: #14221c;
   --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #e7eef1;
-  --global-text-color-light: #91a2ac;
-  --global-theme-color: #82d6ca;
-  --global-hover-color: #b3efe3;
+  --global-text-color: #edf2e8;
+  --global-text-color-light: #a7b6ab;
+  --global-theme-color: #acd2bb;
+  --global-hover-color: #cee7d7;
+  --global-button-text-color: #14221c;
+  --global-feature-bg-color: #0e3123;
   --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #d5dde1;
-  --global-footer-text-color: #0d1720;
-  --global-footer-link-color: #{$black-color};
+  --global-footer-bg-color: #101c16;
+  --global-footer-text-color: #a7b6ab;
+  --global-footer-link-color: #cee7d7;
   --global-distill-app-color: #{$grey-color-light};
   --global-divider-color: rgba(129, 157, 170, 0.22);
-  --global-card-bg-color: rgba(13, 23, 32, 0.82);
+  --global-card-bg-color: #1b2b22;
   --global-back-to-top-bg-color: #{rgba($white-color, 0.5)};
   --global-back-to-top-text-color: #{$black-color};
   --global-newsletter-bg-color: #{$grey-color-light};

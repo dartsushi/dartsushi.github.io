@@ -2,8 +2,8 @@
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
-      {% if page.permalink != '/' %}
-        <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
+      {% if page.permalink != '/' or site.enable_navbar_social != true %}
+        <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/" aria-label="{{ site.first_name }} {{ site.last_name }} — home">
           {% if site.title == 'blank' %}
             {% if site.first_name %}
               <span class="font-weight-bold">

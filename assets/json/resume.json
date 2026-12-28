@@ -6,7 +6,7 @@
     "email": "Atsushi.Ueda@ugent.be",
     "phone": "",
     "url": "https://dartsushi.github.io",
-    "summary": "FWO junior postdoctoral fellow working on tensor networks, critical phenomena, and quantum field theory.",
+    "summary": "FWO junior postdoctoral fellow at Ghent University. I study tensor networks, generalized symmetries, and quantum field theory, with recent work on monopole scattering, duality defects, and quantum simulation.",
     "location": {
       "city": "Ghent",
       "countryCode": "BE",
@@ -39,7 +39,9 @@
       "endDate": "",
       "location": "Ghent, Belgium",
       "summary": "Hosted by the Department of Physics and Astronomy at Ghent University.",
-      "highlights": ["Research on tensor-network methods, critical phenomena, and universal physics in quantum many-body systems."]
+      "highlights": [
+        "Research on lattice realizations of generalized symmetries and monopole scattering, tensor-network algorithms, and universal data in critical systems."
+      ]
     },
     {
       "name": "Ghent University",
@@ -75,6 +77,13 @@
   ],
   "publications": [
     {
+      "name": "Symmetric mass generation of interacting chiral fermions on a one-dimensional lattice without fermion doubling",
+      "publisher": "Physical Review Research",
+      "releaseDate": "2026-10-05",
+      "url": "https://doi.org/10.1103/2v9h-25qs",
+      "summary": ""
+    },
+    {
       "name": "Emergent Andreev reflection from a lattice duality defect",
       "publisher": "Physical Review Letters",
       "releaseDate": "2026-09-29",
@@ -86,6 +95,13 @@
       "publisher": "Nature Physics",
       "releaseDate": "2026-08-07",
       "url": "https://doi.org/10.1038/s41567-026-03390-5",
+      "summary": ""
+    },
+    {
+      "name": "A practical introduction to tensor network renormalization with TNRKit.jl",
+      "publisher": "SciPost Physics Codebases",
+      "releaseDate": "2026-07",
+      "url": "https://doi.org/10.21468/SciPostPhysCodeb.77",
       "summary": ""
     },
     {
@@ -121,12 +137,12 @@
     {
       "name": "Research themes",
       "icon": "fa-solid fa-microscope",
-      "keywords": ["Critical phenomena", "Quantum field theory", "Strongly correlated systems"]
+      "keywords": ["Generalized symmetries", "Quantum field theory", "Critical phenomena", "Quantum many-body systems"]
     },
     {
       "name": "Methods",
       "icon": "fa-solid fa-diagram-project",
-      "keywords": ["Tensor networks", "Renormalization group", "Computational many-body physics"]
+      "keywords": ["Tensor networks", "Renormalization group", "Quantum simulation"]
     }
   ]
 }

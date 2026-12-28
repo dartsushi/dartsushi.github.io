@@ -1,15 +1,11 @@
 ---
 layout: page
 permalink: /publications/
-title: papers
-description: Journal articles and preprints in reverse chronological order.
+title: publications
+description: Tensor networks, generalized symmetries, and quantum field theory. Journal articles, preprints, and thesis.
 nav: true
 nav_order: 2
 ---
-
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}
 

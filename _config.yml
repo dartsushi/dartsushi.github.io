@@ -9,16 +9,15 @@ last_name: Ueda
 contact_note: >
   The best way to reach me is by email.
 description: >
-  Personal academic website of Atsushi Ueda, featuring papers, recent research updates, and links to publications.
+  Atsushi Ueda, theoretical physicist at Ghent University. Tensor networks, generalized symmetries, and quantum field theory.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: tensor networks, renormalization group, critical phenomena, field theory, quantum many-body physics
+keywords: tensor networks, generalized symmetries, monopole scattering, conformal field theory, critical phenomena, quantum simulation
 lang: en
 icon: FOTOau.jpg
 
-URL: https://dartsushi.github.io
+url: https://dartsushi.github.io
 baseurl:
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
@@ -49,13 +48,13 @@ rss_icon: true
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: false
 socials_in_search: true
 bib_search: true
 
 # Dimensions
-max_width: 930px
+max_width: 1080px
 
 # TODO: add layout settings (single page vs. multi-page)
 
@@ -208,6 +207,7 @@ exclude:
   - vendor
   - _posts/
   - _projects/
+  - assets/jupyter/
   - blog.md
   - projects.md
   - people.md
@@ -298,6 +298,8 @@ scholar:
   details_link: Details
 
   query: "@*"
+  sort_by: [year, month]
+  order: descending
   group_by: year
   group_order: descending
 

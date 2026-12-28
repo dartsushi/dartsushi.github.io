@@ -3,6 +3,8 @@ import { highlightSearchTerm } from "./highlight-search-term.js";
 document.addEventListener("DOMContentLoaded", function () {
   // actual bibsearch logic
   const filterItems = (searchTerm) => {
+    const status = document.getElementById("bibsearch-status");
+    if (status) status.textContent = "";
     document.querySelectorAll(".bibliography, .unloaded").forEach((element) => element.classList.remove("unloaded"));
 
     // highlight-search-term
@@ -48,12 +50,28 @@ document.addEventListener("DOMContentLoaded", function () {
         element.classList.add("unloaded");
       }
     });
+    if (status && searchTerm) {
+      const visibleCount = Array.from(document.querySelectorAll(".bibliography > li")).filter((item) => !item.classList.contains("unloaded")).length;
+      status.textContent = `${visibleCount} result${visibleCount === 1 ? "" : "s"}`;
+    }
   };
 
   const updateInputField = () => {
-    const hashValue = decodeURIComponent(window.location.hash.substring(1)); // Remove the '#' character
+    let hashValue;
+    try {
+      hashValue = decodeURIComponent(window.location.hash.substring(1));
+    } catch (error) {
+      hashValue = window.location.hash.substring(1);
+    }
+    const paper = document.getElementById(hashValue);
+    if (paper && paper.closest(".bibliography > li")) {
+      document.getElementById("bibsearch").value = "";
+      filterItems("");
+      requestAnimationFrame(() => paper.scrollIntoView({ block: "start" }));
+      return;
+    }
     document.getElementById("bibsearch").value = hashValue;
-    filterItems(hashValue);
+    filterItems(hashValue.toLowerCase());
   };
 
   // Sensitive search. Only start searching if there's been no input for 300 ms
@@ -61,7 +79,7 @@ document.addEventListener("DOMContentLoaded", function () {
   document.getElementById("bibsearch").addEventListener("input", function () {
     clearTimeout(timeoutId); // Clear the previous timeout
     const searchTerm = this.value.toLowerCase();
-    timeoutId = setTimeout(filterItems(searchTerm), 300);
+    timeoutId = setTimeout(() => filterItems(searchTerm), 300);
   });
 
   window.addEventListener("hashchange", updateInputField); // Update the filter when the hash changes
