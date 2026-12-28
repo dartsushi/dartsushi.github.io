@@ -3,3 +3,7 @@ reddit.com
 
 # Verified APS publication URL returns HTTP 403 to the GitHub Actions link checker.
 ^https://journals\.aps\.org/prresearch/abstract/10\.1103/2v9h-25qs$
+
+# These profile URLs return HTTP 403 to the GitHub Actions link checker.
+^https://orcid\.org/0000-0003-1884-6808/?$
+^https://scholar\.google\.com/citations\?user=l2mt3nEAAAAJ$
